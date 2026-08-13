@@ -1,0 +1,36 @@
+# Build outputs
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.pdb
+
+# Build directories
+build/
+bin/
+obj/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# IDE and editor metadata
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+Thumbs.db
+Desktop.ini
+
